@@ -1,0 +1,40 @@
+2026-12-16 15:32:40,535 INFO request=5512b94f90d0 script=monthly_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:32:57,396 INFO request=5512b94f90d0 script=monthly_dl.py stage=complete filename=2-2_就業履歴一覧（月別集約）_20261216153251737.csv
+2026-12-16 15:32:57,397 INFO request=5512b94f90d0 script=calender_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:33:15,871 INFO request=5512b94f90d0 script=calender_dl.py stage=complete filename=2-4_就業履歴一覧（月別カレンダー）_20261216145827197.csv
+2026-12-16 15:33:18,073 INFO request=5512b94f90d0 type=monthly action=CREATED file_id=2657584028727 history_id=1
+2026-12-16 15:33:20,251 INFO request=5512b94f90d0 type=calendar action=CREATED file_id=2657598176431 history_id=2
+2026-12-16 15:33:20,259 INFO request=5512b94f90d0 stage=complete site_id=00215345401371 month=202209 box_folder_id=447750724261
+2026-12-16 15:48:07,104 ERROR request=f3260f3bce91 stage=box_folder code=BOX_UNAUTHORIZED message=Boxトークンが無効または期限切れです (HTTP 401)
+2026-12-16 15:48:07,105 WARNING request=f3260f3bce91 path=/api/ccus/download status=502
+2026-12-16 15:49:28,159 INFO request=e2db6ca834fb stage=box_folder parent=447750724261 target=447771767318 action=CREATED
+2026-12-16 15:49:28,160 INFO request=e2db6ca834fb script=monthly_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:49:44,052 INFO request=e2db6ca834fb script=calender_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:50:03,763 INFO request=e2db6ca834fb type=monthly action=CREATED box_id=2657607378948 mysql_id=3
+2026-12-16 15:50:05,655 INFO request=e2db6ca834fb type=calendar action=CREATED box_id=2657618649083 mysql_id=4
+2026-12-16 15:54:18,731 INFO request=0ba55217dfba stage=box_folder parent=447750724261 target=447771767318 action=EXISTING
+2026-12-16 15:54:18,733 INFO request=0ba55217dfba script=monthly_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:54:33,399 INFO request=0ba55217dfba script=calender_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 15:54:58,154 INFO request=0ba55217dfba type=monthly action=CREATED box_id=2657626006801 mysql_id=5
+2026-12-16 15:54:59,773 INFO request=0ba55217dfba type=calendar action=CREATED box_id=2657631162018 mysql_id=6
+2026-12-16 16:10:32,751 INFO request=3f579afc1515 stage=box_folder parent=447750724261 target=447771767318 action=EXISTING
+2026-12-16 16:10:32,754 INFO request=3f579afc1515 script=monthly_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 16:10:49,074 INFO request=3f579afc1515 script=calender_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 16:11:24,306 INFO request=3f579afc1515 type=monthly action=CREATED box_id=2657641857434 mysql_id=7
+2026-12-16 16:11:26,538 INFO request=3f579afc1515 type=calendar action=CREATED box_id=2657653928967 mysql_id=8
+2026-12-16 16:11:40,101 INFO request=e1fa36f49fb6 stage=box_folder parent=447750724261 target=447771767318 action=EXISTING
+2026-12-16 16:11:40,103 INFO request=e1fa36f49fb6 script=monthly_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 16:11:56,421 INFO request=e1fa36f49fb6 script=calender_dl.py stage=start site_id=00215345401371 month=202209
+2026-12-16 16:12:22,847 INFO request=e1fa36f49fb6 type=monthly action=CREATED box_id=2657655603854 mysql_id=9
+2026-12-16 16:12:24,650 INFO request=e1fa36f49fb6 type=calendar action=CREATED box_id=2657643409558 mysql_id=10
+2026-12-17 09:53:12,939 WARNING request=529e5db7f3c8 path=/ status=404
+2026-12-17 09:53:12,984 WARNING request=fd3b364a51ff path=/favicon.ico status=404
+2026-12-17 09:54:21,065 ERROR request=7ba7e0b115b7 stage=box_folder code=BOX_UNAUTHORIZED message=Boxトークンが無効または期限切れです (HTTP 401)
+2026-12-17 09:54:21,067 WARNING request=7ba7e0b115b7 path=/api/ccus/download status=502
+2026-12-17 13:09:03,854 ERROR request=eaac797d8d16 stage=box_folder code=BOX_UNAUTHORIZED message=Boxトークンが無効または期限切れです (HTTP 401)
+2026-12-17 13:09:03,858 WARNING request=eaac797d8d16 path=/api/ccus/download status=502
+2026-12-17 13:28:35,319 WARNING request=b847b826684e path=/api/ccus/download status=422
+2026-12-17 13:28:37,900 WARNING request=3b6a273711c5 path=/api/ccus/download status=422
+2026-12-17 13:28:38,568 WARNING request=c48223200b41 path=/api/ccus/download status=422
+2026-12-17 13:29:34,593 ERROR stage=box_ccg status=400
+2026-12-17 13:29:34,594 WARNING request=412978d29b47 path=/api/ccus/download status=503
